@@ -73,5 +73,15 @@ public class College {
                 ", collegePhone=" + collegePhone + ", collegeType=" + collegeType +
                 ", studentCount=" + studentCount + "]";
     }
+
+	public Object getCollegeCode() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	public void setCollegeCode(Object collegeCode) {
+		// TODO Auto-generated method stub
+		
+	}
 }
 

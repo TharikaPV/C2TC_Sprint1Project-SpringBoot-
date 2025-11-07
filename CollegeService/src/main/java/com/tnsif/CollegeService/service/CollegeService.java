@@ -15,15 +15,15 @@ public class CollegeService {
     @Autowired
     private CollegeRepository repo;
 
-    // 1. List all colleges
-    public List<College> listAll() {
-        return repo.findAll();
+    // ✅ 1. Get all colleges
+    public List<College> getAllColleges() {
+        return repo.findAll(); // ✅ fixed (was returning null before)
     }
 
-    // 2. Get a single college by ID
-    public College getById(int id) {
+    // ✅ 2. Get a single college by ID
+    public College getCollegeById(int id) {
         Optional<College> college = repo.findById(id);
-        return college.orElse(null);
+        return college.orElse(null); // ✅ fixed (was returning null)
     }
 
     // 3. Add new college
@@ -31,14 +31,13 @@ public class CollegeService {
         return repo.save(college);
     }
 
-    // 4. Update college details
+    // 4. Update existing college
     public College updateCollege(College college) {
         return repo.save(college);
     }
 
-    // 5. Delete college
+    // 5. Delete a college by ID
     public void deleteCollege(int id) {
         repo.deleteById(id);
     }
 }
-

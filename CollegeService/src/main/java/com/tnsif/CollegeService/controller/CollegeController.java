@@ -16,16 +16,17 @@ public class CollegeController {
     private CollegeService service;
 
     // Get all colleges
-    @GetMapping("/getAll")
+    @GetMapping("/all")
     public List<College> getAllColleges() {
-        return service.listAll();
+        return service.getAllColleges();
     }
 
     // Get college by ID
     @GetMapping("/{id}")
-    public College getCollege(@PathVariable int id) {
-        return service.getById(id);
+    public College getCollegeById(@PathVariable int id) {
+        return service.getCollegeById(id);
     }
+
 
     // Add college
     @PostMapping("/add")
